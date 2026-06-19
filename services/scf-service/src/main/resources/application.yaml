@@ -1,0 +1,31 @@
+spring:
+  application:
+    name: scf-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/globaltrade_db
+    username: gt_user
+    password: gt_password_dev
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    baseline-version: 2 # ⚠️ Lewati V1 & V2
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+  security:
+    jwt:
+      secret: "GlobalTrade2025SuperSecretKeyForJWTToken1234567890123456"
+      expiration: 86400000
+
+server:
+  port: 8082
+
+logging:
+  level:
+    com.globaltrade: DEBUG
