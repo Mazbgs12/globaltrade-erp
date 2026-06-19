@@ -69,7 +69,7 @@ globaltrade-erp/
 cd infrastructure/docker
 docker-compose up -d
 
-###2️⃣ Jalankan Backend Services (4 terminal terpisah)
+### 2️⃣ Jalankan Backend Services (4 terminal terpisah)
 # Terminal 1: LC Service
 cd services/lc-service
 ./mvnw spring-boot:run
@@ -89,12 +89,12 @@ source venv/bin/activate   # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 uvicorn main:app --port 8084
 
-###3️⃣ Jalankan Frontend
+### 3️⃣ Jalankan Frontend
 cd frontend/web
 pnpm install
 pnpm dev
 
-###4️⃣ Akses Aplikasi
+### 4️⃣ Akses Aplikasi
 
 - Frontend: http://localhost:3000
 
@@ -104,7 +104,7 @@ pnpm dev
 
 - FastAPI Docs: http://localhost:8084/docs
 
-###🧪 Testing End-to-End
+### 🧪 Testing End-to-End
 Setelah semua service berjalan, buka browser di http://localhost:3000, login, dan ikuti alur:
 
 1. Ajukan LC → muncul di Dashboard LC
@@ -117,13 +117,13 @@ Setelah semua service berjalan, buka browser di http://localhost:3000, login, da
 
 5. Buka WCO Dashboard → lihat chart dan simulasi
 
-###📚 Dokumentasi Desain
+### 📚 Dokumentasi Desain
 Seluruh spesifikasi desain (analisis kebutuhan, arsitektur, DFD, BPMN, ERD, UI/UX, dll.) tersedia di folder docs/.
 
-###👥 Tim Pengembang
+### 👥 Tim Pengembang
 Muhammad Bagus Kurniawan – 240605110100
 
-###📄 Lisensi
+### 📄 Lisensi
 Proyek ini dibuat untuk keperluan akademik (Praktikum Rekayasa Perangkat Lunak) dan tidak untuk komersial.
 
-###© 2026 GlobalTrade ERP – All Rights Reserved.
+### © 2026 GlobalTrade ERP – All Rights Reserved.
