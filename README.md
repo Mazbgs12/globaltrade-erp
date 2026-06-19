@@ -1,5 +1,31 @@
 # GlobalTrade ERP — Trade Finance & Supply Chain Finance Hub
 
+<div align="center">
+
+![CI](https://github.com/USERNAME/globaltrade-erp/actions/workflows/ci.yml/badge.svg)
+![Repo Size](https://img.shields.io/github/repo-size/USERNAME/globaltrade-erp)
+![Last Commit](https://img.shields.io/github/last-commit/USERNAME/globaltrade-erp)
+![License](https://img.shields.io/badge/License-Academic%20Use%20Only-red)
+
+</div>
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-21-blue?logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.x-green?logo=springboot)
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.111.0-teal?logo=fastapi)
+![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?logo=typescript)
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-blue?logo=postgresql)
+![MongoDB](https://img.shields.io/badge/MongoDB-7.0-green?logo=mongodb)
+![Redis](https://img.shields.io/badge/Redis-7.2-red?logo=redis)
+![Apache Kafka](https://img.shields.io/badge/Kafka-7.6.0-black?logo=apachekafka)
+![Docker](https://img.shields.io/badge/Docker-24.x-blue?logo=docker)
+
+</div>
+
 Platform otomasi perdagangan internasional yang mengintegrasikan **Letter of Credit (LC)**, **Supply Chain Finance Marketplace**, **Asuransi Kredit**, dan **Optimasi Modal Kerja** dalam satu sistem terintegrasi.
 
 ---
